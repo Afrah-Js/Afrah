@@ -48,8 +48,8 @@
 🔹 Developed using Spring Boot  
 🔹 Features book issue/return and user management  
 
-### 🌦️ **Weather App**  
-🔹 Real-time weather updates using APIs  
+### 🌦️ **Expense Tracker**  
+🔹 Help users record, manage, and analyze their daily expenses  
 🔹 Built with MERN stack  
 
 ---
